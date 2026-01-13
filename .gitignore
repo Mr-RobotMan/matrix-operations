@@ -1,0 +1,12 @@
+*.o
+*.exe
+*.class
+*.bin
+*.out
+build/
+dist/
+node_modules/
+venv/
+__pycache__/
+.env
+.vscode/
